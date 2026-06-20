@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BYD Pakistan RAG Assistant</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <header class="navbar">
+        <div class="brand">BYD Pakistan RAG Assistant</div>
+        <nav>
+            <a href="#features">Features</a>
+            <a href="#demo">Demo</a>
+            <a href="#technology">Technology</a>
+            <a href="#faq">FAQ</a>
+        </nav>
+        <a class="nav-button" href="https://byd-pakistan-rag-assistant-gshswvpfqkqs4ympmnxzvo.streamlit.app" target="_blank">Launch Chatbot</a>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero-content">
+                <p class="eyebrow">AI Powered Vehicle Information Assistant</p>
+                <h1>Ask Questions About BYD Cars in Pakistan</h1>
+                <p class="hero-text">
+                    A professional RAG-based chatbot that answers questions about BYD ATTO 2, ATTO 3,
+                    BYD Shark 6, and BYD Seal using PDF documents, Gemini API, embeddings, and retrieval-based search.
+                </p>
+                <div class="hero-actions">
+                    <a class="primary-button" href="https://byd-pakistan-rag-assistant-gshswvpfqkqs4ympmnxzvo.streamlit.app" target="_blank">Try the Chatbot</a>
+                    <a class="secondary-button" href="https://github.com/umair67416-lgtm/byd-pakistan-rag-assistant" target="_blank">View GitHub Repository</a>
+                </div>
+            </div>
+
+            <div class="hero-card">
+                <div class="card-header">Sample Interaction</div>
+                <div class="chat-bubble user">Which BYD car is PHEV?</div>
+                <div class="chat-bubble bot">BYD Shark 6 is a Plug-in Hybrid Electric Vehicle and is available in Pakistan.</div>
+                <div class="chat-bubble user">BYD Seal ke colors kya hain?</div>
+                <div class="chat-bubble bot">BYD Seal Pakistan mein Aurora White aur Cosmos Black colors mein available hai.</div>
+            </div>
+        </section>
+
+        <section id="features" class="section">
+            <div class="section-heading">
+                <p class="eyebrow">Features</p>
+                <h2>Why Use This Assistant?</h2>
+            </div>
+            <div class="grid four">
+                <div class="feature-card">
+                    <h3>PDF-Based Answers</h3>
+                    <p>The assistant retrieves information from BYD Pakistan PDF documents before generating responses.</p>
+                </div>
+                <div class="feature-card">
+                    <h3>Car Comparisons</h3>
+                    <p>Users can compare BYD ATTO 2, ATTO 3, Shark 6, and Seal based on available data.</p>
+                </div>
+                <div class="feature-card">
+                    <h3>Roman Urdu Support</h3>
+                    <p>The chatbot can understand Roman Urdu questions and respond in Roman Urdu.</p>
+                </div>
+                <div class="feature-card">
+                    <h3>Source Visibility</h3>
+                    <p>Retrieved PDF chunks can be viewed to understand where the answer came from.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="demo" class="section split">
+            <div>
+                <p class="eyebrow">Use Cases</p>
+                <h2>Questions Users Can Ask</h2>
+                <p>
+                    The assistant is useful for quick information about BYD vehicles, including prices,
+                    variants, colors, range, charging, battery, performance, and technology features.
+                </p>
+            </div>
+            <div class="questions-box">
+                <p>What is the price of BYD ATTO 2?</p>
+                <p>Which BYD car is PHEV?</p>
+                <p>What colors are available for BYD Seal?</p>
+                <p>Is Shark 6 AWD or FWD?</p>
+                <p>BYD Seal ke colors kya hain?</p>
+                <p>How many cars are available?</p>
+            </div>
+        </section>
+
+        <section id="technology" class="section">
+            <div class="section-heading">
+                <p class="eyebrow">Technology</p>
+                <h2>How the System Works</h2>
+            </div>
+            <div class="process">
+                <div class="process-step">
+                    <span>01</span>
+                    <h3>PDF Processing</h3>
+                    <p>BYD PDF files are read, converted into text, and split into chunks.</p>
+                </div>
+                <div class="process-step">
+                    <span>02</span>
+                    <h3>Embeddings</h3>
+                    <p>Text chunks are converted into embeddings and stored in a saved index.</p>
+                </div>
+                <div class="process-step">
+                    <span>03</span>
+                    <h3>Retrieval</h3>
+                    <p>User questions are matched with relevant PDF chunks using cosine similarity.</p>
+                </div>
+                <div class="process-step">
+                    <span>04</span>
+                    <h3>Generation</h3>
+                    <p>Gemini generates the final answer using the retrieved context.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="faq" class="section faq">
+            <div class="section-heading">
+                <p class="eyebrow">FAQ</p>
+                <h2>Frequently Asked Questions</h2>
+            </div>
+            <details>
+                <summary>Is this a normal chatbot?</summary>
+                <p>No. It is a RAG-based chatbot because it retrieves information from PDF documents before generating answers.</p>
+            </details>
+            <details>
+                <summary>Which vehicles are included?</summary>
+                <p>BYD ATTO 2, BYD ATTO 3, BYD Shark 6, and BYD Seal.</p>
+            </details>
+            <details>
+                <summary>Can it answer Roman Urdu?</summary>
+                <p>Yes. It can understand Roman Urdu questions and respond in Roman Urdu.</p>
+            </details>
+            <details>
+                <summary>Where is the chatbot deployed?</summary>
+                <p>The chatbot is deployed on Streamlit Community Cloud and connected with GitHub.</p>
+            </details>
+        </section>
+
+        <section class="cta">
+            <h2>Ready to Ask About BYD Pakistan Cars?</h2>
+            <p>Open the assistant and ask questions about BYD models, pricing, features, and specifications.</p>
+            <a class="primary-button" href="https://byd-pakistan-rag-assistant-gshswvpfqkqs4ympmnxzvo.streamlit.app" target="_blank">Launch BYD Assistant</a>
+        </section>
+    </main>
+
+    <footer>
+        <p>BYD Pakistan RAG Assistant | PDC CCP Project | Spring 2026</p>
+    </footer>
+</body>
+</html>
